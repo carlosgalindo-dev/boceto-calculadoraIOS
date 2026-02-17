@@ -11,7 +11,7 @@ export const globalStyles = StyleSheet.create({
     calculatorContainer: {
         flex: 1,
         justifyContent: 'flex-end',
-        paddingBottom: 20,
+        padding: 25,
     },
 
     mainResult: {
@@ -53,4 +53,4 @@ export const globalStyles = StyleSheet.create({
         fontWeight: '300',
         fontFamily: 'SpaceMono',
     },
-});
+} as const);

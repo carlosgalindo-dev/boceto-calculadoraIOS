@@ -1,6 +1,7 @@
 import { globalStyles } from "@/styles/global-style";
 import { useFonts } from "expo-font";
 import { Slot } from "expo-router";
+import { StatusBar } from "expo-status-bar";
 import { View } from "react-native";
 
 const RootLayout = () => {
@@ -15,6 +16,7 @@ const RootLayout = () => {
   return (
     <View style={globalStyles.background}>
       <Slot />
+      <StatusBar style="light" />
     </View>
   );
 };

@@ -5,7 +5,7 @@ interface Props extends TextProps {
   variant?: "h1" | "h2";
 }
 
-const ThemeText = ({ children, variant = "h1", ...rest }: Props) => {
+const ThemeText = ({ children, variant = "h1", ...allProps }: Props) => {
   return (
     <Text
       style={[
@@ -15,7 +15,7 @@ const ThemeText = ({ children, variant = "h1", ...rest }: Props) => {
       ]}
       numberOfLines={1}
       adjustsFontSizeToFit
-      {...rest}
+      {...allProps}
     >
       {children}
     </Text>
